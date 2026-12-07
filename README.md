@@ -1,27 +1,26 @@
 # MdHeroDocs
 
-Public documentation for **MdHero** — a cross-platform desktop markdown explorer and editor with live preview, search, wiki-links, tags, and block-level git diff rendered directly into the preview.
+Review local Git changes and GitHub pull requests directly in rendered Markdown with **MdHero**. See what changed in context, then copy review notes to share with your coding agent.
+
+**Windows:** [Get MdHero from the Microsoft Store](https://apps.microsoft.com/detail/9P3G5KCMB6K7).
 
 ## What lives here
 
 This repository hosts the public-facing legal and support pages for MdHero. The application source itself is in a separate repository.
 
-- [Privacy Policy](PRIVACY.md) — what MdHero does and does not do with your data. Short version: nothing.
+- [Privacy Policy](PRIVACY.md): what stays on your device and when MdHero connects to the network.
 - [Support](SUPPORT.md) — how to report a bug or ask a question.
 - [License](LICENSE) — MIT.
 
 ## About MdHero
 
-MdHero is a desktop tool for developers and PR reviewers working with markdown documents. It opens any folder on your machine as a workspace, renders markdown in a live preview, and overlays a **block-level diff against any git ref** directly into the rendered output. That makes it especially useful for reviewing prose-heavy pull requests and seeing exactly what an AI coding agent changed.
+Open a local folder as a workspace to edit and preview Markdown, search across notes, and see block-level diffs against a Git ref. You can also open a GitHub pull request to review changed Markdown without cloning the repository.
 
-The app is fully offline. There are no accounts, no sign-in, no telemetry, and no network requests originating from MdHero itself. Everything is processed locally.
+Local workspaces are processed on your device. MdHero doesn’t send telemetry or upload local Markdown files. Opening a GitHub pull request fetches its content from GitHub, and local previews can load linked HTTPS images. See the [Privacy Policy](PRIVACY.md) for details, including optional GitHub CLI sign-in.
 
-## Installers
+## Install and update
 
-MdHero ships for Windows, macOS, and Linux. Installation links and release notes are published with each tagged release.
-
-- **Microsoft Store**: [apps.microsoft.com/detail/9P3G5KCMB6K7](https://apps.microsoft.com/detail/9P3G5KCMB6K7).
-- **Direct download**: [GitHub Releases](https://github.com/debmis/MdHero/releases) (Windows `.exe` installer, macOS `.dmg`, Linux `.AppImage` and `.deb`).
+Use the Microsoft Store link above for the Windows Store version. If you installed MdHero outside the Store on Windows, macOS, or Linux, check the source you originally installed it from for updates.
 
 ## Reporting issues
 
