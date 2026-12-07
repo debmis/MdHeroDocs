@@ -14,7 +14,7 @@ The application source repository is private. This repository serves as the publ
 
 A quick sanity check that often saves a round-trip:
 
-1. **Update to the latest version** if you can. Releases are posted at <https://github.com/debmis/MdHero/releases>.
+1. **Update to the latest version** if you can. For the Windows Store version, go to [MdHero in the Microsoft Store](https://apps.microsoft.com/detail/9P3G5KCMB6K7). For other installs, check the source you originally installed MdHero from.
 2. **Check open issues** — your problem may already be tracked or have a workaround.
 3. **Reproduce on a minimal workspace** — open a folder with just two or three small markdown files and confirm the issue still happens. This rules out workspace-specific corruption and gives a clear test case.
 
